@@ -1,11 +1,10 @@
 ## Kuro-Shicha
 
-I build web apps and an AI-powered tabletop RPG.
+正在制作美味大奋中...
 
 这里是67餐厅，你必须吃完这些才能离开！
 
-[Project Evil](https://github.com/Kuro-Shicha/Project_Evil) · 本来想让 AI 陪我跑团  
-现在我在教它扣血
+[Project Evil](https://github.com/Kuro-Shicha/Project_Evil)跑团领域大神
 
 [博客管理系统](https://github.com/Kuro-Shicha/personalBlogManager)　/　[考试复习助手](https://github.com/Kuro-Shicha/exam-review-expert)　/　[全部菜单 ↗](https://github.com/Kuro-Shicha?tab=repositories)
 
