@@ -1,6 +1,6 @@
 ![Kuro-Shicha · AI / Game Systems / Web](./night.svg)
 
-你好，我是 **Kuro-Shicha**。我做 Web 应用，也在写一款能用自然语言玩的像素 RPG。
+这里是67餐厅，你必须吃完这些才能离开！
 
 ## [Project Evil](https://github.com/Kuro-Shicha/Project_Evil)　/　8-bit AI 沙盒跑团
 
